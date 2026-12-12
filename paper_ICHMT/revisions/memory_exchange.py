@@ -19,6 +19,9 @@ parser.add_argument("--de", type=float, default=1.)
 parser.add_argument("--g", type=float, default=0.5)
 parser.add_argument("--natural", action="store_true")
 parser.add_argument("--map", action="store_true", help="Three memory donors at a fixed constant-current concentration profile")
+parser.add_argument("--horizon",type=int,default=2)
+parser.add_argument("--rate",type=float,default=1.)
+parser.add_argument("--budget",action="store_true")
 args = parser.parse_args()
 job = json.loads((out.parents[1] / "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb1_standard/job.json").read_text())
 p = Parameters(**job["parameters"])
@@ -35,14 +38,14 @@ for name, rates in histories.items():
     m.set_uniform(p.theta0)
     for rate in rates:
         elapsed = 0.
-        half = job["end_s"]/2
+        half = job["end_s"]/(2*args.rate)
         while half-elapsed > 1e-9:
-            dt = min(job["end_s"]/args.steps, half-elapsed)
+            dt = min(2*half/args.steps, half-elapsed)
             if elapsed == 0:
                 dt = min(dt, job["dt_s"])
             while True:
                 try:
-                    m.step(dt, rate*current)
+                    m.step(dt, rate*args.rate*current)
                     break
                 except RuntimeError:
                     dt /= 2
@@ -69,8 +72,13 @@ for recipient, base in charged.items():
         assert np.allclose(m.state.x.array[maps[0]],base[maps[0]],atol=1e-10,rtol=0)
         for indices in maps[1:]:
             assert np.allclose(m.state.x.array[indices],memory[indices],atol=1e-10,rtol=0)
-        for i in range(args.steps+1):
-            metrics = m.metrics() if i == 0 else m.step(2*td/args.steps,0.)
+        rest_times = np.arange(args.steps*args.horizon//2+1)*2*td/args.steps
+        if args.budget:
+            split = args.steps//4
+            rest_times = np.r_[np.linspace(0,rest_times[split],16*split+1),rest_times[split+1:]]
+        previous_theta = None
+        for i,time_s in enumerate(rest_times):
+            metrics = m.metrics() if i == 0 else m.step(float(time_s-rest_times[i-1]),0.)
             mean.value = metrics["mean_theta"]
             assert abs(mean.value-.2001) < job["mass_tolerance"]
             prof = m.profile()
@@ -79,6 +87,10 @@ for recipient, base in charged.items():
             strength = np.where(total*mix < 0, np.minimum(abs(total),abs(mix)),0.)
             weights = prof["x_reference"]**2*np.tile([5/18,4/9,5/18], args.cells)
             rates = {}
+            if args.budget:
+                centered = prof["theta"]-mean.value
+                rates["squared_increment"] = 0. if previous_theta is None else float(3/args.cells*(weights @ ((centered-previous_theta)**2)))
+                previous_theta = centered.copy()
             if args.map:
                 theta_x = -prof["flux_mixing_mol_m2_s"]*p.radius*prof["radial_stretch"]**2/(p.diffusivity*p.cmax)
                 # Gauss integration of the continuous variance identity on the discrete fields.
@@ -87,7 +99,7 @@ for recipient, base in charged.items():
                     integrand = 6*theta_x*prof[flux]/(p.radius*p.cmax)
                     rates[key+"_rate_s_inv"] = float(quadrature @ integrand)
                     rates[key+"_unit_stretch_rate_s_inv"] = float(quadrature @ (integrand*prof["radial_stretch"]**2))
-            rows.append(dict(**rates,recipient=recipient,donor=donor,time_s=i*2*td/args.steps,
+            rows.append(dict(**rates,recipient=recipient,donor=donor,time_s=time_s,
                 mean=float(mean.value),variance=float(fem.assemble_scalar(variance)),
                 diffusion_entropy_W_K=metrics["diffusion_dissipation_W"]/p.temperature,
                 viscous_entropy_W_K=metrics["viscous_dissipation_W"]/p.temperature,
@@ -101,10 +113,15 @@ if args.map:
     out = out/"memory_map"
     out.mkdir(exist_ok=True)
     prefix = f"map_de{args.de:g}_g{args.g:g}"
+if args.horizon != 2 or args.rate != 1 or args.budget:
+    out = out.parent/"mechanics_checks"
+    out.mkdir(exist_ok=True)
+    prefix += f"_T{args.horizon}_rate{args.rate:g}_budget{int(args.budget)}"
 with (out/f"{prefix}_n{args.cells}_s{args.steps}.csv").open("w",newline="") as f:
     writer = csv.DictWriter(f,fieldnames=rows[0])
     writer.writeheader()
     writer.writerows(rows)
+
 
 
 
