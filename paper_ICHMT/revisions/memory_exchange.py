@@ -18,6 +18,7 @@ parser.add_argument("steps", type=int)
 parser.add_argument("--de", type=float, default=1.)
 parser.add_argument("--g", type=float, default=0.5)
 parser.add_argument("--natural", action="store_true")
+parser.add_argument("--map", action="store_true", help="Three memory donors at a fixed constant-current concentration profile")
 args = parser.parse_args()
 job = json.loads((out.parents[1] / "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb1_standard/job.json").read_text())
 p = Parameters(**job["parameters"])
@@ -52,6 +53,8 @@ for name, rates in histories.items():
 
 rows = []
 for recipient, base in charged.items():
+    if args.map and recipient != "constant":
+        continue
     for donor, memory in charged.items():
         if args.natural and recipient != donor:
             continue
@@ -75,7 +78,16 @@ for recipient, base in charged.items():
             mix = prof["flux_mixing_mol_m2_s"]/scale
             strength = np.where(total*mix < 0, np.minimum(abs(total),abs(mix)),0.)
             weights = prof["x_reference"]**2*np.tile([5/18,4/9,5/18], args.cells)
-            rows.append(dict(recipient=recipient,donor=donor,time_s=i*2*td/args.steps,
+            rates = {}
+            if args.map:
+                theta_x = -prof["flux_mixing_mol_m2_s"]*p.radius*prof["radial_stretch"]**2/(p.diffusivity*p.cmax)
+                # Gauss integration of the continuous variance identity on the discrete fields.
+                quadrature = weights/args.cells
+                for key, flux in (("mix", "flux_mixing_mol_m2_s"), ("mechanical", "flux_mechanical_mol_m2_s")):
+                    integrand = 6*theta_x*prof[flux]/(p.radius*p.cmax)
+                    rates[key+"_rate_s_inv"] = float(quadrature @ integrand)
+                    rates[key+"_unit_stretch_rate_s_inv"] = float(quadrature @ (integrand*prof["radial_stretch"]**2))
+            rows.append(dict(**rates,recipient=recipient,donor=donor,time_s=i*2*td/args.steps,
                 mean=float(mean.value),variance=float(fem.assemble_scalar(variance)),
                 diffusion_entropy_W_K=metrics["diffusion_dissipation_W"]/p.temperature,
                 viscous_entropy_W_K=metrics["viscous_dissipation_W"]/p.temperature,
@@ -85,10 +97,16 @@ for recipient, base in charged.items():
                 uphill_1e6=np.average(strength>1e-6,weights=weights),
                 uphill_1e4=np.average(strength>1e-4,weights=weights)))
 prefix = f"scan_de{args.de:g}_g{args.g:g}" if args.natural else ("memory" if (args.de,args.g)==(1.,.5) else f"memory_de{args.de:g}_g{args.g:g}")
+if args.map:
+    out = out/"memory_map"
+    out.mkdir(exist_ok=True)
+    prefix = f"map_de{args.de:g}_g{args.g:g}"
 with (out/f"{prefix}_n{args.cells}_s{args.steps}.csv").open("w",newline="") as f:
     writer = csv.DictWriter(f,fieldnames=rows[0])
     writer.writeheader()
     writer.writerows(rows)
+
+
 
 
 
