@@ -1,0 +1,31 @@
+{
+  "quadratic_raw": {
+    "model": "quadratic_raw",
+    "length": 1.0,
+    "ridge": 0.0,
+    "validation_score": 0.001272209587044667,
+    "training_s": 0.0009787409999972851
+  },
+  "rbf_krr_raw": {
+    "model": "rbf_krr_raw",
+    "length": 4.0,
+    "ridge": 1e-08,
+    "validation_score": 5.4894357440025664e-05,
+    "training_s": 0.013419757000008303
+  },
+  "quadratic_dimensionless": {
+    "model": "quadratic_dimensionless",
+    "length": 1.0,
+    "ridge": 0.0,
+    "validation_score": 0.0014151949490982894,
+    "training_s": 0.0008908960000013622
+  },
+  "rbf_krr_dimensionless": {
+    "model": "rbf_krr_dimensionless",
+    "length": 4.0,
+    "ridge": 1e-08,
+    "validation_score": 0.00043774669987758685,
+    "training_s": 0.013522554000005016
+  },
+  "primary_model": "rbf_krr_raw"
+}

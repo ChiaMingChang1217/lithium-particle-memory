@@ -1,0 +1,22 @@
+{
+  "seed": 20261113,
+  "bounds": {
+    "radius_factor": [0.5, 2.0],
+    "rate_factor": [0.5, 2.0],
+    "young_factor": [0.8, 1.2],
+    "omega_factor": [0.8, 1.2]
+  },
+  "core_counts": {"train": 256, "validation": 32, "test": 64},
+  "extension_counts": {"train": 256, "validation": 32, "test": 64},
+  "grid_side": 9,
+  "quality_random_train_points": 16,
+  "mean_theta_increment": 0.2,
+  "cells": 160,
+  "reference_dt_s": 1.8680857580208439,
+  "diffusion_step_divisor": 200,
+  "quality_relative_tolerance": 0.01,
+  "mass_absolute_tolerance": 1e-7,
+  "default_workers": 4,
+  "default_hours": 44,
+  "job_timeout_minutes": 30
+}

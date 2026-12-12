@@ -1,0 +1,131 @@
+{
+  "source_sha256": {
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb0_standard/history.csv.gz": "a4ca45051ae41e22c98a869405be95ffe3f3c4c306b5838c7b0d16aefd8abba5",
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb0_standard/profiles.npz": "a9830354713d89347335e4b9490d6f92c15ea01beb998a4b938da392f9f5fcd9",
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb0_standard/job.json": "b5a668696ec45f22361456fb3b482df3d48bb0fd2f35f381166eaf5dc8a046f2",
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb1_standard/history.csv.gz": "eee781ec3f7a36742146a35e535691dd48bd9073f3c2e9638ce966362b47809f",
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb1_standard/profiles.npz": "49fa8935674ae7cf8205b9d299844f75f847737a95f650573a4b0d7da6f61a93",
+    "results/ml_scans/20261115T113144_138021Z_scan/cases/p00760_fb1_standard/job.json": "48d9c6e00a33003a9da1c24f48f41591dee495ed8567275567906c8ac77d7617"
+  },
+  "accepted_history_rows": 1905,
+  "snapshot_history_max_error": 0.0,
+  "time_alignment": "identical; no temporal interpolation",
+  "zero_time_reductions": "undefined 0/0; excluded",
+  "endpoint_stress_reduction_percent": 65.0573255853036,
+  "endpoint_contrast_reduction_percent": 65.1349470800162,
+  "window_peak_reduction_percent": 8.648639257671519,
+  "peak_times_s": [
+    442.73632465094204,
+    220.43411944645928
+  ],
+  "snapshots": [
+    {
+      "time_s": 711.740673805941,
+      "mean_theta": 0.04012100848402226,
+      "mechanical_share_min": 0.2679453840256208,
+      "mechanical_share_max": 0.29988712092996045,
+      "mechanical_share_mid": 0.27814200672587747,
+      "mix_inward_all": true,
+      "mechanical_inward_all": true
+    },
+    {
+      "time_s": 1423.4813476118943,
+      "mean_theta": 0.08014201692169792,
+      "mechanical_share_min": 0.43513986366525453,
+      "mechanical_share_max": 0.44970673878502054,
+      "mechanical_share_mid": 0.43968228582353847,
+      "mix_inward_all": true,
+      "mechanical_inward_all": true
+    },
+    {
+      "time_s": 2135.222021417856,
+      "mean_theta": 0.12016302533134879,
+      "mechanical_share_min": 0.5354464255352436,
+      "mechanical_share_max": 0.5434166962236149,
+      "mechanical_share_mid": 0.5379041543460328,
+      "mix_inward_all": true,
+      "mechanical_inward_all": true
+    },
+    {
+      "time_s": 2846.962695223742,
+      "mean_theta": 0.16018403373690832,
+      "mechanical_share_min": 0.6025895792346383,
+      "mechanical_share_max": 0.6074810997263762,
+      "mechanical_share_mid": 0.604088538318824,
+      "mix_inward_all": true,
+      "mechanical_inward_all": true
+    },
+    {
+      "time_s": 3556.835283271607,
+      "mean_theta": 0.20010000012447815,
+      "mechanical_share_min": 0.6506608004338242,
+      "mechanical_share_max": 0.6539137367649993,
+      "mechanical_share_mid": 0.6516537965956549,
+      "mix_inward_all": true,
+      "mechanical_inward_all": true
+    }
+  ],
+  "reconstruction_checks": [
+    {
+      "feedback": 0,
+      "snapshot": 1,
+      "P1_fit_max_abs": 8.881784197001252e-16,
+      "normalized_flux_closure": 4.309041974910322e-17
+    },
+    {
+      "feedback": 0,
+      "snapshot": 2,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 0,
+      "snapshot": 3,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 0,
+      "snapshot": 4,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 0,
+      "snapshot": 5,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 0.0
+    },
+    {
+      "feedback": 1,
+      "snapshot": 1,
+      "P1_fit_max_abs": 8.881784197001252e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 1,
+      "snapshot": 2,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 1,
+      "snapshot": 3,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 1,
+      "snapshot": 4,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    },
+    {
+      "feedback": 1,
+      "snapshot": 5,
+      "P1_fit_max_abs": 4.440892098500626e-16,
+      "normalized_flux_closure": 1.7236167899641288e-16
+    }
+  ],
+  "method": "P1 eta and log(theta) reconstructed cellwise from three saved Gauss samples; flux evaluated at cell centers. eta_mech=eta-log(theta) is the discrete projected mechanical contribution. No derivative across cell interfaces; no extra J in reference flux."
+}

@@ -1,0 +1,582 @@
+{
+  "status": "PASS",
+  "criterion": "Combined mesh x2 and timestep /2; peak difference <1%; no rejected steps",
+  "comparisons": [
+    {
+      "point_id": "p00000",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 7.558217086951017e-05,
+      "peak_time_difference_s": 3.4960047997560366,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00000",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00025744100515786986,
+      "peak_time_difference_s": 2.0976028798536674,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00001",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.850524472118027e-05,
+      "peak_time_difference_s": 3.4960047997560366,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00001",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0005844818515754467,
+      "peak_time_difference_s": 1.3984019199024829,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00002",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 7.558217086918174e-05,
+      "peak_time_difference_s": 3.4960047997560366,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00002",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00039423824019218416,
+      "peak_time_difference_s": 2.0976028798536674,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00003",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.850524472132626e-05,
+      "peak_time_difference_s": 3.4960047997560366,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00003",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0008386649403344819,
+      "peak_time_difference_s": 1.3984019199024829,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00004",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 3.6656724340925737e-05,
+      "peak_time_difference_s": 3.495317691894499,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00004",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0009944219929041338,
+      "peak_time_difference_s": 2.0971906151367676,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00005",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 1.3630769566568006e-05,
+      "peak_time_difference_s": 2.0971906151367676,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00005",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0019326082999113253,
+      "peak_time_difference_s": 2.0971906151367534,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00006",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 3.66567243410354e-05,
+      "peak_time_difference_s": 3.495317691894499,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00006",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00139181314347138,
+      "peak_time_difference_s": 2.0971906151367676,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00007",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 1.363076956642165e-05,
+      "peak_time_difference_s": 2.0971906151367676,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00007",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.002635612268478041,
+      "peak_time_difference_s": 1.3981270767578593,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00008",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 3.195925956007942e-05,
+      "peak_time_difference_s": 254.99370596987592,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00008",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00018855485429832892,
+      "peak_time_difference_s": 0.934042878995001,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00009",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0007111413666954203,
+      "peak_time_difference_s": 255.9277488488758,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00009",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0004013565391793711,
+      "peak_time_difference_s": 1.8680857580148995,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00010",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 3.195925955974866e-05,
+      "peak_time_difference_s": 254.99370596987592,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00010",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00028027059948316667,
+      "peak_time_difference_s": 1.8680857580102384,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00011",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0007111413666954203,
+      "peak_time_difference_s": 255.9277488488758,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00011",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0005593962802169873,
+      "peak_time_difference_s": 1.8680857580193333,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00012",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0014713225122072028,
+      "peak_time_difference_s": 1.8680857580050088,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00012",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0006363918694411164,
+      "peak_time_difference_s": 0.9340428790105761,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00013",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0014962345985833098,
+      "peak_time_difference_s": 1.8680857579960275,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00013",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0011506603821027988,
+      "peak_time_difference_s": 4.945377440890297e-12,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00014",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0014713225122071469,
+      "peak_time_difference_s": 1.8680857580050088,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00014",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0008629684341469467,
+      "peak_time_difference_s": 0.9340428790146689,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00015",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0014962345985833848,
+      "peak_time_difference_s": 1.8680857579960275,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00015",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0015326466140140708,
+      "peak_time_difference_s": 3.183231456205249e-12,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00028",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0007737999773663462,
+      "peak_time_difference_s": 127.95876394071342,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00028",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0007925460058549314,
+      "peak_time_difference_s": 0.9340055762064594,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00048",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 2.1121329456664227e-05,
+      "peak_time_difference_s": 3.7341499848129445,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00048",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0016957420187539258,
+      "peak_time_difference_s": 0.9335374962025185,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00059",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 1.3090583489240643e-05,
+      "peak_time_difference_s": 3.733209753522999,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00059",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0021644991281962594,
+      "peak_time_difference_s": 1.8666048767610732,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00060",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0009002733405307606,
+      "peak_time_difference_s": 144.71966062470312,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00060",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0007958512247585376,
+      "peak_time_difference_s": 1.8673504596753219,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00067",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.941126710533009e-05,
+      "peak_time_difference_s": 4.669501734191499,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00067",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00030592243729925337,
+      "peak_time_difference_s": 1.8678006936765996,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00078",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 0.0014586975353014767,
+      "peak_time_difference_s": 1.8680009536551552,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00078",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0009436347786134849,
+      "peak_time_difference_s": 3.524291969370097e-12,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00141",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 5.520473386203715e-05,
+      "peak_time_difference_s": 2.328536705578898,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00141",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0007365555759767062,
+      "peak_time_difference_s": 2.3285367055785287,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00152",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.529272801819229e-05,
+      "peak_time_difference_s": 3.735128407051434,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00152",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.00045285033340313266,
+      "peak_time_difference_s": 1.867564203529298,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00173",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.781706333738263e-05,
+      "peak_time_difference_s": 2.801377140059685,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00173",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0004113998295736877,
+      "peak_time_difference_s": 1.8675847600408133,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00194",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 3.3816473040512356e-05,
+      "peak_time_difference_s": 2.8018212329848495,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00194",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0014635806551078776,
+      "peak_time_difference_s": 1.867880821989857,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00202",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 6.251722146339563e-05,
+      "peak_time_difference_s": 2.8013395005513075,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00202",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0005332696848158416,
+      "peak_time_difference_s": 0.9337798335160414,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00220",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 5.753324176498317e-06,
+      "peak_time_difference_s": 2.8008196899023687,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00220",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0018445553607961118,
+      "peak_time_difference_s": 0.9336065633001454,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00221",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 1.0830834375680916e-05,
+      "peak_time_difference_s": 3.735490460921767,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00221",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.001968993238053793,
+      "peak_time_difference_s": 1.8677452304606845,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00241",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 5.856638110384143e-05,
+      "peak_time_difference_s": 2.8014359961341597,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00241",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.001059426475060929,
+      "peak_time_difference_s": 1.8676239974227684,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00254",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 2.5637328196083644e-05,
+      "peak_time_difference_s": 2.7998902489578654,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00254",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0015890239661441635,
+      "peak_time_difference_s": 0.9332967496529534,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00259",
+      "feedback": 0,
+      "passed": true,
+      "peak_relative_difference": 5.094824531779673e-05,
+      "peak_time_difference_s": 3.7345840963863566,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    },
+    {
+      "point_id": "p00259",
+      "feedback": 1,
+      "passed": true,
+      "peak_relative_difference": 0.0008013458105036507,
+      "peak_time_difference_s": 0.9336460240966744,
+      "standard_rejected_steps": 0,
+      "refined_rejected_steps": 0
+    }
+  ]
+}

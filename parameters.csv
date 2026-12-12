@@ -1,0 +1,9 @@
+name,value,unit,status,source_doi,verification_status
+diffusivity,1.5e-14,m2/s,assumed,10.1002/aenm.202202584,D0_verified_Table2_but_transfer_to_constant_Fick_D_is_assumed
+cmax,128000,mol/m3,literature,10.1002/aenm.202202584,verified_Table2_upstream_Si_not_direct_SiO_measurement
+omega,4.625e-6,m3/mol,literature,10.1002/aenm.202202584,verified_Table2_upstream_amorphous_Si_not_direct_SiO_measurement
+young,3e10,Pa,assumed,,verification_material_not_calibrated_SiO
+poisson,0.3,1,assumed,,verification_material_not_calibrated_SiO
+radius,1e-6,m,assumed,,benchmark_geometry
+temperature,298.15,K,assumed,,isothermal
+theta0,0.1,1,assumed,,stress_free_reference

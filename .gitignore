@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+results/ml_scans/*/cases/

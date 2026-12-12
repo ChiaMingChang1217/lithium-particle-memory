@@ -1,0 +1,35 @@
+{
+  "train_points": 512,
+  "validation_points": 64,
+  "test_points": 128,
+  "targets": [
+    "peak_off_MPa",
+    "peak_on_MPa",
+    "contrast_off",
+    "contrast_on"
+  ],
+  "feature_sets": [
+    "raw",
+    "dimensionless"
+  ],
+  "target_transform": "ln(stress/E), ln(final concentration contrast)",
+  "lengths": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "ridges": [
+    1e-10,
+    1e-08,
+    1e-06
+  ],
+  "selection": "minimum validation RMSE in training-standardized transformed targets, averaged over four outputs",
+  "test_policy": "Frozen selection before evaluation; no refit on validation; evaluate test once",
+  "seed": 20261117,
+  "software": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4"
+  }
+}

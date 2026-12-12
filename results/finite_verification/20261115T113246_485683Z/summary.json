@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "uniform_volume_0.0001",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_stress_over_E_0.0001",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "no_flux_mass_0.0001",
+      "error": 9.486769009248164e-20,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "no_flux_energy_0.0001",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_volume_0.1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_stress_over_E_0.1",
+      "error": 1.1516623018502303e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "no_flux_mass_0.1",
+      "error": 1.3877787807814457e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "no_flux_energy_0.1",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_volume_0.4",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_stress_over_E_0.4",
+      "error": 3.22321246031878e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "no_flux_mass_0.4",
+      "error": 5.551115123125783e-17,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "no_flux_energy_0.4",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_volume_0.8001",
+      "error": 4.440892098500626e-16,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "uniform_stress_over_E_0.8001",
+      "error": 5.593050747537113e-15,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "no_flux_mass_0.8001",
+      "error": 1.1102230246251565e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "no_flux_energy_0.8001",
+      "error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "name": "charge_balance_False",
+      "error": 2.073381149158532e-12,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "small_strain_concentration_False",
+      "error": 6.745937142227376e-12,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "small_strain_surface_u_relative_False",
+      "error": 7.789725395834779e-07,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "small_strain_stress_relative_False",
+      "error": 0.0013436177581740997,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "charge_balance_True",
+      "error": 1.403583598402175e-12,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "small_strain_concentration_True",
+      "error": 2.690002387506496e-11,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "small_strain_surface_u_relative_True",
+      "error": 4.047153476793852e-07,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "name": "small_strain_stress_relative_True",
+      "error": 0.0008183680488408673,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "coarse_large_charge_balance",
+      "error": 1.780797731498751e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "coarse_large_positive_J",
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "coarse_large_deformation_exercised",
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "closed_relaxation_energy_increase",
+      "error": 1.5996250129269079e-15,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "closed_relaxation_mass",
+      "error": 8.79296635503124e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    }
+  ],
+  "experimental_validation": "NOT_VALIDATED"
+}

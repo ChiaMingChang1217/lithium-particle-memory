@@ -1,0 +1,88 @@
+{
+  "baseline": {
+    "point_id": "p00760",
+    "split": "surface_grid",
+    "stage": "surface_grid",
+    "radius_factor": 1.0,
+    "rate_factor": 1.0,
+    "young_factor": 1.0,
+    "omega_factor": 1.0,
+    "E_MPa": 30000.0,
+    "alpha": 0.592,
+    "gamma": 94.54580987307882,
+    "beta": 0.06291355633740914,
+    "peak_off_MPa": 35.28925818290291,
+    "peak_on_MPa": 32.23721754595531,
+    "contrast_off": 0.011277540714193901,
+    "contrast_on": 0.003931920538076422,
+    "peak_reduction_percent": 8.648639257671519,
+    "contrast_reduction_percent": 65.1349470800162
+  },
+  "dimensionless_ranges": {
+    "alpha": [
+      0.4736,
+      0.7103999999999999
+    ],
+    "beta": [
+      0.007864194542176142,
+      0.5033084506992731
+    ],
+    "gamma": [
+      75.63664789846305,
+      113.4549718476946
+    ]
+  },
+  "contrast_reduction_range": [
+    47.08534017731337,
+    76.091693141144
+  ],
+  "grid_contrast_reduction_range": [
+    63.74145933123696,
+    65.2815543364841
+  ],
+  "max_contrast_qa_percent": 0.06859089361354044,
+  "max_similarity_spread_percent": {
+    "peak_off_MPa": 0.012306644131061513,
+    "peak_on_MPa": 0.3329545833126089,
+    "contrast_off": 4.1414354553917855e-05,
+    "contrast_on": 0.0005534509795606389
+  },
+  "similarity_groups": 25,
+  "repeated_similarity_groups": 21,
+  "points_peak_reduction_above_10pct": 320,
+  "points_contrast_reduction_above_10pct": 801,
+  "models": [
+    {
+      "model": "quadratic_raw",
+      "peak_off_MPa_RMSE": 0.038132028896132764,
+      "peak_on_MPa_RMSE": 0.2647631379651602,
+      "contrast_off_RMSE": 5.803481523305316e-06,
+      "contrast_on_RMSE": 3.204989804843241e-05,
+      "peak_reduction_percentage_points_RMSE": 0.1819289475658296
+    },
+    {
+      "model": "quadratic_dimensionless",
+      "peak_off_MPa_RMSE": 0.040660239668703746,
+      "peak_on_MPa_RMSE": 0.29714507803410684,
+      "contrast_off_RMSE": 6.087350008744141e-06,
+      "contrast_on_RMSE": 3.356772361927609e-05,
+      "peak_reduction_percentage_points_RMSE": 0.20746850246248982
+    },
+    {
+      "model": "rbf_krr_raw",
+      "peak_off_MPa_RMSE": 0.017220204347124828,
+      "peak_on_MPa_RMSE": 0.005959134019530818,
+      "contrast_off_RMSE": 3.4837483666971836e-06,
+      "contrast_on_RMSE": 1.8914467329904374e-06,
+      "peak_reduction_percentage_points_RMSE": 0.007738109806865752
+    },
+    {
+      "model": "rbf_krr_dimensionless",
+      "peak_off_MPa_RMSE": 0.014136948474384441,
+      "peak_on_MPa_RMSE": 0.04946537539509371,
+      "contrast_off_RMSE": 2.3548253094038396e-06,
+      "contrast_on_RMSE": 1.3037185600725165e-06,
+      "peak_reduction_percentage_points_RMSE": 0.06779375637716072
+    }
+  ]
+}
